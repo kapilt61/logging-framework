@@ -1,0 +1,14 @@
+{
+  "defaultLogLevel": "INFO",
+  "defaultAppender": "CONSOLE",
+  "configs": {
+    "root": {
+      "logLevel": "INFO",
+      "appenderType": "CONSOLE"
+    },
+    "logging.external": {
+      "logLevel": "INFO",
+      "appenderType": "CONSOLE"
+    }
+  }
+}
